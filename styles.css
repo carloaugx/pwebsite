@@ -884,26 +884,94 @@ html[data-theme="paper"] .exp-row.is-current .exp-dot {
 }
 
 @media (max-width: 640px) {
+  html {
+    scroll-padding-top: 5.25rem;
+  }
+
   .page-backdrop {
     padding: 0.65rem 0.5rem 1.75rem;
   }
 
   .ssh-titlebar {
-    padding: 0.6rem 0.85rem;
+    padding: 0.5rem 0.75rem;
+    gap: 0.45rem 0.5rem;
+  }
+
+  .titlebar-left {
+    gap: 0.45rem;
+  }
+
+  .window-dots {
+    gap: 0.3rem;
+  }
+
+  .dot {
+    width: 9px;
+    height: 9px;
+  }
+
+  .prompt-arrow,
+  .session-shell {
+    display: none;
+  }
+
+  .session-host {
+    font-size: 0.74rem;
+  }
+
+  .theme-btn {
+    padding: 0.16rem 0.42rem;
+    font-size: 0.68rem;
+    gap: 0.28rem;
+  }
+
+  .theme-dot {
+    width: 8px;
+    height: 8px;
   }
 
   .ssh-nav {
     order: 3;
     width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
     padding-top: 0.35rem;
     border-top: 1px solid var(--card-border);
     justify-content: space-between;
-    font-size: 0.75rem;
+    gap: 0.2rem;
+    font-size: 0.69rem;
+  }
+
+  .ssh-nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .ssh-nav a {
+    padding: 0.15rem 0.2rem;
+    white-space: nowrap;
   }
 
   .ssh-body {
-    padding: 1rem 1rem 1.4rem;
-    gap: 1.75rem;
+    padding: 0.9rem 0.85rem 1.4rem;
+    gap: 1.65rem;
+  }
+
+  .motd-bar {
+    font-size: 0.72rem;
+    gap: 0.2rem 0.5rem;
+  }
+
+  .motd-bar > span:first-child {
+    width: 100%;
+  }
+
+  .motd-bar > .motd-sep:first-of-type {
+    display: none;
+  }
+
+  .cmd-line {
+    font-size: 0.73rem;
   }
 
   .hero-card {
