@@ -1,0 +1,6 @@
+# Local design backups & OS artifacts
+backup/
+.DS_Store
+Thumbs.db
+*~
+*.swp
