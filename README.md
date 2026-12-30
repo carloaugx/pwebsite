@@ -1,6 +1,6 @@
 # carloaug.com — Personal Website of Calogero Augusta
 
-Minimalist, Linux SSH / TUI-inspired personal website for **Calogero Augusta** (*IT Architecture & Infrastructure Senior Manager*), featuring a **Nord Slate** default theme with a **Paper Light** switcher.
+Minimalist, Linux SSH / TUI-inspired personal website for **Calogero Augusta**, featuring a **Nord Slate** default theme with a **Paper Light** switcher.
 
 ## Stack
 
