@@ -411,11 +411,6 @@ a {
   font-size: 0.96rem;
 }
 
-.hero-summary strong {
-  color: var(--fg-strong);
-  font-weight: 600;
-}
-
 /* Action Buttons — Equal 3-column grid & unified palette */
 .hero-actions {
   display: grid;
