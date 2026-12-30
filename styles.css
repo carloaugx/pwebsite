@@ -100,7 +100,6 @@ code,
 .ssh-titlebar,
 .motd-bar,
 .cmd-line,
-.location-pill,
 .card-kicker,
 .cert-tag,
 .sidenote-comment,
@@ -358,7 +357,9 @@ a {
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   gap: 0.75rem;
+  padding-bottom: 2.5rem;
 }
 
 .avatar-frame {
@@ -375,26 +376,6 @@ a {
   border-radius: 8px;
   object-fit: cover;
   display: block;
-}
-
-.location-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  padding: 0.25rem 0.65rem;
-  border-radius: 999px;
-  background-color: var(--pill-bg);
-  color: var(--fg-strong);
-  font-size: 0.75rem;
-  white-space: nowrap;
-}
-
-.status-led {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background-color: var(--accent-green);
-  box-shadow: 0 0 0 3px rgba(163, 190, 140, 0.2);
 }
 
 .hero-content-col {
@@ -424,18 +405,6 @@ a {
   font-weight: 600;
   margin-left: 0.12rem;
   animation: cursorBlink 1.15s infinite;
-}
-
-.hero-role {
-  margin: 0;
-  font-size: 1.05rem;
-  font-weight: 600;
-  color: var(--accent-cyan);
-}
-
-.hero-company {
-  color: var(--fg-muted);
-  font-weight: 500;
 }
 
 .hero-summary {
