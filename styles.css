@@ -838,12 +838,18 @@ html[data-theme="paper"] .exp-row.is-current .exp-dot {
   color: var(--fg-muted);
 }
 
-.status-left,
-.status-right {
+.status-left {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 0.55rem 0.95rem;
+}
+
+.status-right {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.5rem;
 }
 
 .tmux-pill {
